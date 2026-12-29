@@ -1,0 +1,16 @@
+PERPUSTAKAAN: Modul 4 + 5 (folder backend) dan Modul 6 (folder frontend)
+
+Sekali saja:
+1. Laragon: Menu > Tools > Path > Add Laragon to Path (PHP minimal 8.2).
+2. Laragon: Start All.
+3. Ekstrak zip ini, lalu klik dua kali 1-PASANG.bat.
+   Jika ditanya membuat database, pilih Yes.
+
+Setiap mau dipakai:
+1. Laragon: Start All.
+2. Klik dua kali 2-JALANKAN.bat (tidak perlu Live Server).
+
+Login admin: admin@gmail.com / 11223344 (akun pengembangan)
+Database: codelab5_perpustakaan (user root, tanpa password; ubah di backend/.env jika beda)
+
+Catatan: zip ini berisi file .env. Jangan diunggah ke repository publik.

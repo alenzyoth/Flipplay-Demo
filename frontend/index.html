@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katalog Perpustakaan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Katalog Perpustakaan</h1>
+      <p>Lihat, tambah, dan hapus koleksi buku.</p>
+    </div>
+  </header>
+  <main>
+    <aside>
+      <form id="book-form" novalidate>
+        <h2>Tambah buku</h2>
+        <label>Judul <input name="title" placeholder="Contoh: Laravel Dasar"></label>
+        <small id="error-title"></small>
+        <label>Penulis <input name="author" placeholder="Nama penulis"></label>
+        <small id="error-author"></small>
+        <button type="submit">Simpan buku</button>
+      </form>
+      <details open>
+        <summary>Login admin (wajib untuk tambah dan hapus)</summary>
+        <form id="login-form">
+          <label>Email <input name="email" type="email" autocomplete="username" required></label>
+          <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+          <button type="submit">Masuk</button>
+        </form>
+      </details>
+    </aside>
+    <section>
+      <p id="notice" role="status"></p>
+      <p id="status" role="status"></p>
+      <ul id="book-list"></ul>
+      <nav>
+        <button id="prev" type="button">Sebelumnya</button>
+        <span id="page-info"></span>
+        <button id="next" type="button">Berikutnya</button>
+      </nav>
+    </section>
+  </main>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
